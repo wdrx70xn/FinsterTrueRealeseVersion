@@ -1,4 +1,4 @@
-# NetPunk
+# Finster
 
 <p align="center"><img src="./Raw/Screenshots/1.png"  /></p>
 
@@ -10,6 +10,8 @@
 [icon-ru]: https://img.shields.io/badge/lang-ru-orange?style=flat-square
 
 Основная задача создания новой полноценной игры на основе существующего контента для Space Station 14, с упором в уникальный лор и ролевую составляющую.
+
+FAQ: для того чтобы спиздить отсюда механики, нужно быть растлителем малолетних. 
 
 ## Ссылки
 
