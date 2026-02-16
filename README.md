@@ -1,4 +1,4 @@
-# NetPunk
+# FINSTER!!!
 
 <p align="center"><img src="./Raw/Screenshots/1.png"  /></p>
 
@@ -10,6 +10,8 @@
 [icon-ru]: https://img.shields.io/badge/lang-ru-orange?style=flat-square
 
 The main goal is to create a new game based on existing content for Space Station 14, with a focus on unique lore and RolePlay expirience.
+
+kto spizdit chto-to, tot pedophil
 
 ## Links
 
